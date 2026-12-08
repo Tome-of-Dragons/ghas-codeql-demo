@@ -23,3 +23,7 @@ The intentionally unsafe fixture can also be run to demonstrate the finding:
 ```sh
 python src/intentional_findings.py
 ```
+
+`src/pr_finding_demo.py` is an additional synthetic weak-hashing example used
+to demonstrate a new CodeQL alert in the pull request that adds it. It is not
+a real credential or authentication flow.
